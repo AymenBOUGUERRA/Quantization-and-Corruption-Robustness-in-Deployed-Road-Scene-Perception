@@ -256,7 +256,8 @@
   .lead { font-size: 1.08rem; color: var(--ink-2); }
   .abstract p { color: var(--ink); text-align: left; }
 
-  .showcase { margin: 34px 0 6px; }
+  .showcase { width: min(calc(100vw - 48px), 1960px); margin: 34px 0 6px 50%; translate: -50% 0; }
+  .showcase .plate { padding: clamp(6px, 0.8vw, 12px); }
   .showcase figure { margin: 0; }
   .plate.deck { padding: 0; overflow: hidden; aspect-ratio: 16 / 9; background: #000; }
   .plate.deck iframe { display: block; width: 100%; height: 100%; border: 0; }
