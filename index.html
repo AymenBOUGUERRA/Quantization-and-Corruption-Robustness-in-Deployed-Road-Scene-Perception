@@ -256,6 +256,10 @@
   .lead { font-size: 1.08rem; color: var(--ink-2); }
   .abstract p { color: var(--ink); text-align: left; }
 
+  .showcase { margin: 34px 0 6px; }
+  .showcase figure { margin: 0; }
+  .plate.deck { padding: 0; overflow: hidden; aspect-ratio: 16 / 9; background: #000; }
+  .plate.deck iframe { display: block; width: 100%; height: 100%; border: 0; }
   figure { margin: 30px 0; }
   .plate {
     display: block; background: var(--plate); border: 1px solid var(--plate-line);
@@ -427,6 +431,16 @@
         BibTeX
       </a>
     </div>
+  </div>
+
+  <!-- ===================== PRESENTATION ===================== -->
+  <div class="showcase" id="slides">
+    <figure>
+      <div class="plate deck">
+        <iframe src="slides/ICVES2026_slides.html" title="IEEE ICVES 2026 presentation: Quantization and Corruption Robustness in Deployed Road-Scene Perception" allow="fullscreen; autoplay" allowfullscreen></iframe>
+      </div>
+      <figcaption><b>IEEE ICVES 2026 presentation.</b> Click the right side of a slide to advance and the left side to go back (or use the arrow keys); press F for full screen, or <a href="slides/ICVES2026_slides.html" target="_blank" rel="noopener noreferrer">open the slides in their own tab</a>.</figcaption>
+    </figure>
   </div>
 
   <!-- ===================== OVERVIEW ===================== -->

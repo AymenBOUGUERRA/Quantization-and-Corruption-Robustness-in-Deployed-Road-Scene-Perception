@@ -13,6 +13,8 @@ Université Paris-Saclay, CEA-List
 [![Slides](https://img.shields.io/badge/Slides-ICVES%202026-ff7f0e)](https://aymenbouguerra.github.io/Quantization-and-Corruption-Robustness-in-Deployed-Road-Scene-Perception/slides/ICVES2026_slides.html)
 [![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)](#-citation)
 
+<a href="https://aymenbouguerra.github.io/Quantization-and-Corruption-Robustness-in-Deployed-Road-Scene-Perception/slides/ICVES2026_slides.html"><img src="assets/slides_title.jpg" width="700" alt="IEEE ICVES 2026 presentation (click to open the slides)"></a>
+
 <img src="assets/teaser.jpg" width="420" alt="Overview: a bus the FP32 model misreads under blur and the W8A8 model reads correctly; the accuracy gain across the severity window; the INT8 detector speed-up">
 
 <sub><b>(A)</b> Under Gaussian blur σ=6 the full-precision model calls this bus a truck; the 8-bit model does not.<br>
