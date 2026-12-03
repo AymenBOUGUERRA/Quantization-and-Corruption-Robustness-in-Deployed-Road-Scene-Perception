@@ -10,6 +10,7 @@ Université Paris-Saclay, CEA-List
 
 [![Project page](https://img.shields.io/badge/Project-page-1f77b4)](https://aymenbouguerra.github.io/Quantization-and-Corruption-Robustness-in-Deployed-Road-Scene-Perception/)
 [![Code](https://img.shields.io/badge/Code-CEA--List-24292f)](https://github.com/CEA-LIST/Quantization-and-Corruption-Robustness-in-Deployed-Road-Scene-Perception)
+[![Slides](https://img.shields.io/badge/Slides-ICVES%202026-ff7f0e)](https://aymenbouguerra.github.io/Quantization-and-Corruption-Robustness-in-Deployed-Road-Scene-Perception/slides/ICVES2026_slides.html)
 [![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)](#-citation)
 
 <img src="assets/teaser.jpg" width="420" alt="Overview: a bus the FP32 model misreads under blur and the W8A8 model reads correctly; the accuracy gain across the severity window; the INT8 detector speed-up">
