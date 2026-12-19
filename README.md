@@ -104,7 +104,7 @@ If you find this work useful, please cite:
 ```bibtex
 @inproceedings{bouguerra2026perception,
   title     = {Quantization and Corruption Robustness in Deployed Road-Scene Perception},
-  author    = {Bouguerra, Aymen and Radermacher, Ansgar and Arnez, Fabio and Mraidha, Chokri},
+  author    = {Aymen Bouguerra and Ansgar Radermacher and Fabio Arnez and Chokri Mraidha},
   booktitle = {IEEE International Conference on Vehicular Electronics and Safety (ICVES)},
   address   = {Cochabamba, Bolivia},
   year      = {2026}
@@ -119,7 +119,7 @@ Chokri Mraidha and Fabio Arnez.
 ```bibtex
 @inproceedings{bouguerra26a,
   title     = {Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on {VLMs} Beyond Accuracy},
-  author    = {Bouguerra, Aymen and Montoya Vasquez, Daniel Alfonso and Gomez-Villa, Alexandra and Mraidha, Chokri and Arnez, Fabio},
+  author    = {Aymen Bouguerra and Daniel Alfonso {Montoya Vasquez} and Alexandra Gomez-Villa and Chokri Mraidha and Fabio Arnez},
   booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
   pages     = {9363--9391},
   year      = {2026},
